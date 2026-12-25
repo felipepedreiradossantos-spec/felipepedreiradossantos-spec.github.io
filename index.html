@@ -5,45 +5,76 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Felipe Pedreira | Apartamentos em Salvador</title>
 <meta name="description" content="Consultor de imóveis em Salvador e Região Metropolitana. Eu monto o plano pra você sair do aluguel.">
+<meta name="theme-color" content="#0f1a30">
 <meta property="og:title" content="Felipe Pedreira | Apartamentos em Salvador">
 <meta property="og:description" content="Eu monto o plano pra você sair do aluguel.">
 <meta property="og:image" content="felipe-foto.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--fundo:#f7f5f0;--marinho:#1d2b4a;--verde:#2f7d5b;--verde-escuro:#246347;--cartao:#fff;--suave:#5b6478;--linha:#e6e1d6}
+:root{--fundo:#0f1a30;--texto:#f4f1ea;--verde:#2f9e6e;--verde-claro:#5fd39c;--cartao:rgba(255,255,255,.06);--borda:rgba(255,255,255,.14);--suave:#aab3c5}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--fundo);color:var(--marinho);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;min-height:100vh;display:flex;justify-content:center}
-main{width:100%;max-width:440px;padding:48px 20px 32px;text-align:center}
-.foto{width:112px;height:112px;border-radius:50%;object-fit:cover;border:4px solid var(--cartao);box-shadow:0 4px 14px rgba(29,43,74,.15)}
-h1{font-size:1.5rem;margin-top:16px}
-.cargo{color:var(--suave);margin-top:4px;font-size:.95rem}
-.frase{font-size:1.15rem;font-weight:700;margin:22px 0 28px;line-height:1.35}
-.frase span{color:var(--verde)}
-.botao{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:18px;border-radius:16px;font-size:1.08rem;font-weight:700;text-decoration:none;margin-bottom:14px;transition:transform .15s}
+body{background:var(--fundo);color:var(--texto);font-family:"Poppins",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;min-height:100vh;display:flex;justify-content:center}
+main{width:100%;max-width:440px;padding:44px 20px 32px;text-align:center;}
+@keyframes sobe{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.foto-anel{display:inline-block;padding:4px;border-radius:50%;background:rgba(255,255,255,.25)}
+.foto{display:block;width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid var(--fundo)}
+h1{font-size:1.55rem;font-weight:700;margin-top:16px;letter-spacing:.2px}
+.cargo{color:var(--suave);margin-top:4px;font-size:.9rem}
+.insta{display:inline-block;margin-top:10px;color:var(--verde-claro);font-size:.88rem;font-weight:500;text-decoration:none}
+.selos{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.selo{font-size:.78rem;font-weight:500;padding:6px 12px;border-radius:999px;background:var(--cartao);border:1px solid var(--borda);color:var(--texto)}
+.selo b{color:var(--verde-claro);font-weight:600}
+.frase{font-size:1.2rem;font-weight:600;margin:26px 0 26px;line-height:1.4}
+.frase span{color:var(--verde-claro)}
+.botao{display:flex;align-items:center;gap:12px;width:100%;padding:15px 14px;border-radius:18px;text-decoration:none;margin-bottom:14px;transition:transform .15s,box-shadow .15s;text-align:left}
 .botao:active{transform:scale(.98)}
-.botao svg{width:24px;height:24px;flex-shrink:0}
-.whats{background:var(--verde);color:#fff;box-shadow:0 4px 14px rgba(47,125,91,.3)}
-.cat{background:var(--cartao);color:var(--marinho);border:2px solid var(--marinho)}
-.sub{display:block;font-weight:400;font-size:.85rem;opacity:.85;margin-top:2px}
-.botao div{text-align:left}
-footer{margin-top:28px;color:var(--suave);font-size:.8rem}
+.icone{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.icone svg{width:24px;height:24px}
+.titulo{display:block;font-size:.95rem;font-weight:600}
+.sub{display:block;font-size:.76rem;opacity:.85;margin-top:1px}
+.seta{margin-left:auto;font-size:1.3rem;opacity:.7}
+.whats{background:#2a8f63;color:#fff}
+.whats .icone{background:rgba(255,255,255,.18)}
+
+.cat{background:var(--cartao);color:var(--texto);border:1px solid var(--borda);}
+.cat .icone{background:rgba(95,211,156,.14);color:var(--verde-claro)}
+.passos{margin-top:22px;padding:18px;border-radius:18px;background:var(--cartao);border:1px solid var(--borda);text-align:left}
+.passos h2{font-size:.9rem;font-weight:600;color:var(--suave);margin-bottom:12px;text-align:center}
+.passo{display:flex;align-items:center;gap:12px;font-size:.84rem;margin-bottom:10px}
+.passo:last-child{margin-bottom:0}
+.num{width:26px;height:26px;border-radius:50%;background:var(--verde);color:#fff;font-weight:600;font-size:.8rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+footer{margin-top:26px;color:var(--suave);font-size:.78rem}
+@media (prefers-reduced-motion:reduce){main,.whats{animation:none}}
 </style>
 </head>
 <body>
 <main>
-  <img class="foto" src="felipe-foto.webp" alt="Foto do Felipe Pedreira" width="112" height="112">
+  <span class="foto-anel"><img class="foto" src="felipe-foto.webp" alt="Foto do Felipe Pedreira" width="120" height="120"></span>
   <h1>Felipe Pedreira</h1>
   <p class="cargo">Consultor de imóveis em Salvador e Região Metropolitana</p>
+  <a class="insta" href="https://www.instagram.com/felipepedreira.consultor/">@felipepedreira.consultor</a>
   <p class="frase">Você escolhe o apê.<br><span>Eu monto o plano</span> pra você sair do aluguel.</p>
 
   <a class="botao whats" href="https://wa.me/5571983328582?text=Oi%20Felipe%2C%20quero%20montar%20meu%20plano%20para%20sair%20do%20aluguel">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.6c1.8 1 3.7 1.5 5.7 1.5 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.5z"/></svg>
-    <div>Falar comigo no WhatsApp<span class="sub">Monto o seu plano sem compromisso</span></div>
+    <span class="icone"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.900 1.2 3.1c.1.2 2.1 3.2 5.1 4.500.7.3 1.300.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.6c1.8 1 3.7 1.5 5.7 1.5 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.200-3.4-8.5z"/></svg></span>
+    <span><span class="titulo">Falar comigo no WhatsApp</span><span class="sub">Tire suas dúvidas e monte seu plano</span></span>
+    <span class="seta">›</span>
   </a>
 
   <a class="botao cat" href="https://felipepedreiradossantos-spec.github.io/catalogo/">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h14V9"/><path d="M10 21v-6h4v6"/></svg>
-    <div>Ver apartamentos disponíveis<span class="sub">Catálogo com fotos e preços</span></div>
+    <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h14V9"/><path d="M10 21v-6h4v6"/></svg></span>
+    <span><span class="titulo">Ver apartamentos disponíveis</span><span class="sub">Catálogo com fotos e preços</span></span>
+    <span class="seta">›</span>
   </a>
+
+  <section class="passos">
+    <h2>Como funciona</h2>
+    <div class="passo"><span class="num">1</span>Você me chama e conta o que procura</div>
+    <div class="passo"><span class="num">2</span>Eu monto o plano de pagamento com você</div>
+    <div class="passo"><span class="num">3</span>Você pega a chave do seu apê</div>
+  </section>
 
   <footer>Salvador e Região Metropolitana</footer>
 </main>
